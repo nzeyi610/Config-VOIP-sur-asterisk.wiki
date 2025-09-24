@@ -1,0 +1,1 @@
+[Welcome to the Config-VOIP-sur-asterisk wiki!](https://github.com/Jean-Lionel/asterisk_config/tree/main)https://github.com/[Jean-Lionel/asterisk_config](https://github.com/Jean-Lionel/asterisk_config/tree/main)/tree/main
